@@ -58,7 +58,7 @@ jobs:
         # flags 的 -march=haswell 一致，产物最低 CPU 要求同为 Haswell，无额外约束。
         run: |
           export PATH=/opt/x86_64-linux-gnu/bin:$PATH
-          git -c advice.detachedHead=false clone --depth=1 -b v3.5.3 https://github.com/microsoft/mimalloc.git mimalloc-src
+          git -c advice.detachedHead=false clone --depth=1 -b v3.7.2 https://github.com/microsoft/mimalloc.git mimalloc-src
           cmake -B mimalloc-src/build -S mimalloc-src \
             -DCMAKE_BUILD_TYPE=Release \
             -DCMAKE_C_FLAGS="-Wa,-O2 -D__1ENABLE_AGGRESSIVE_GRAPHITE9__ -fno-math-errno -falign-loops=32:16:16:11 -flimit-function-alignment -ffunction-sections -fdata-sections" \
